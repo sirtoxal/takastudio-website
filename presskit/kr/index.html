@@ -1,253 +1,50 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>HexaFootball 프레스 키트 — Taka Studio</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: { navy: '#0C1B2A', sea: '#0E6E6E', sand: '#E5D3B3', foam: '#CFE7E4' },
-          fontFamily: { 
-            display: ['Outfit', 'sans-serif'], 
-            sans: ['Inter', 'Noto Sans KR', 'Noto Sans JP', 'Noto Sans SC', 'sans-serif'] 
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    html { scroll-behavior: smooth; }
-    .grain::before {
-      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .08; z-index: 10;
-      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="4" /></filter><rect width="100%" height="100%" filter="url(%23n)" opacity=".3"/></svg>');
-      mix-blend-mode: overlay;
-    }
-    section { scroll-margin-top: 140px; }
-    .gallery-img { cursor: zoom-in; transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
-    .gallery-img:hover { opacity: 0.9; transform: scale(1.02); }
-    
-    .feature-list li { position: relative; padding-left: 1.5rem; margin-bottom: 0.75rem; color: rgba(255,255,255,0.8); line-height: 1.8; font-size: 1rem; }
-    .feature-list li::before { content: "●"; position: absolute; left: 0; color: #0E6E6E; font-size: 0.8rem; top: 0.2rem; }
-    
-    /* 버튼 디자인: 아이콘 왼쪽 배치 */
-    .btn-download-primary { @apply flex flex-row items-center justify-center gap-3 bg-sea hover:bg-white hover:text-navy text-white px-6 py-5 rounded-2xl text-[11px] font-bold tracking-[0.15em] transition-all duration-300 shadow-xl shadow-sea/20 active:scale-[0.98] uppercase w-full; }
-    .btn-download-secondary { @apply flex flex-row items-center justify-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 text-white px-6 py-4 rounded-2xl text-[10px] font-bold tracking-[0.1em] transition-all duration-300 active:scale-[0.98] uppercase w-full; }
-    
-    .sidebar-label { @apply text-[10px] font-bold text-sea uppercase tracking-[0.3em] mb-1.5 block opacity-80; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HexaFootball 프레스 키트 | Taka Studio</title>
+<meta name="description" content="모든 패스와 드리블, 슛이 하나의 결정이 되는 PC용 턴제 축구 전략 게임입니다.">
+<link rel="canonical" href="https://www.takastudio.games/presskit/kr">
+<link rel="alternate" hreflang="en" href="https://www.takastudio.games/presskit">
+<link rel="alternate" hreflang="tr" href="https://www.takastudio.games/presskit/tr">
+<link rel="alternate" hreflang="es" href="https://www.takastudio.games/presskit/es">
+<link rel="alternate" hreflang="pt" href="https://www.takastudio.games/presskit/pt">
+<link rel="alternate" hreflang="ja" href="https://www.takastudio.games/presskit/jp">
+<link rel="alternate" hreflang="ko" href="https://www.takastudio.games/presskit/kr">
+<link rel="alternate" hreflang="zh-CN" href="https://www.takastudio.games/presskit/cn">
+<link rel="alternate" hreflang="x-default" href="https://www.takastudio.games/presskit">
+<meta property="og:title" content="HexaFootball 프레스 키트">
+<meta property="og:description" content="모든 패스와 드리블, 슛이 하나의 결정이 되는 PC용 턴제 축구 전략 게임입니다.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.takastudio.games/presskit/downloads/HexaFootball_key_art_1920x1080.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D1B29">
+<link rel="icon" href="/TakaIcon.ico">
+<link rel="stylesheet" href="/presskit/assets/press.css">
 </head>
-
-<body class="bg-navy text-white antialiased font-sans grain pt-20">
-
-  <header class="fixed top-0 left-0 w-full z-[100] bg-navy border-b border-white/10 shadow-2xl">
-    <div class="max-w-[1500px] mx-auto px-6 py-4 flex justify-between items-center text-[10px] font-bold tracking-[0.2em] uppercase">
-      <a href="https://takastudio.games" class="flex items-center gap-2 hover:text-sea transition-all group">
-        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
-        HOME
-      </a>
-      <nav class="flex gap-4 items-center">
-        <a href="https://www.takastudio.games/presskit" class="text-white/40 hover:text-sea">ENGLISH</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/tr" class="text-white/40 hover:text-sea">TÜRKÇE</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/es" class="text-white/40 hover:text-sea">ESPAÑOL</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/pt" class="text-white/40 hover:text-sea">PORTUGUÊS</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/jp" class="text-white/40 hover:text-sea">日本語</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/kr" class="text-white">한국어</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/cn" class="text-white/40 hover:text-sea">简体中文</a>
-      </nav>
-    </div>
-  </header>
-
-  <div class="w-full aspect-[4/1] overflow-hidden relative border-b border-white/10">
-    <img src="../../HexaFootball_Twitter_Cover.png" class="w-full h-full object-cover" alt="HexaFootball">
-    <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/20 to-transparent"></div>
-  </div>
-
-  <div class="max-w-[1500px] mx-auto px-6 mt-16 relative z-20 pb-40">
-    <div class="flex flex-col lg:flex-row gap-8 xl:gap-14 justify-center items-start">
-      
-      <aside class="w-full lg:w-56 flex-shrink-0 lg:sticky lg:top-32">
-        <div class="space-y-8">
-          <div class="rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
-            <img src="../../HexaFootball 748x896 Art.png" class="w-full h-auto" alt="Art">
-          </div>
-          <nav class="flex flex-col space-y-1 text-[10px] font-bold tracking-[0.2em] uppercase text-white/20">
-            <a href="#pitch" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">PITCH</a>
-            <a href="#history" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">개발 경위</a>
-            <a href="#features" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">주요 특징</a>
-            <a href="#media" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all text-sea">미디어 자산</a>
-            <a href="#contact" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">문의하기</a>
-          </nav>
-        </div>
-      </aside>
-
-      <aside class="w-full lg:w-60 flex-shrink-0 lg:sticky lg:top-32">
-        <div>
-          <h2 class="font-display text-2xl mb-8 border-b border-sea/30 pb-3 uppercase tracking-wider font-bold">팩트시트</h2>
-          <div class="space-y-8 text-sm">
-            <div>
-              <span class="sidebar-label">개발사</span>
-              <p class="text-white/80">Taka Studio<br><span class="opacity-40 text-[11px] font-normal">터키 이스탄불</span></p>
-            </div>
-            <div>
-              <span class="sidebar-label">출시 예정일</span>
-              <p class="text-white/80 font-bold">2026년 Q3 예정</p>
-            </div>
-            <div>
-              <span class="sidebar-label">플랫폼</span>
-              <p class="text-white/80 underline decoration-white/10 underline-offset-4">PC (Steam)</p>
-            </div>
-            <div class="flex flex-col">
-              <span class="sidebar-label">웹사이트</span>
-              <a href="https://takastudio.games" target="_blank" class="text-sea hover:text-white transition underline decoration-sea/30 underline-offset-8">takastudio.games</a>
-            </div>
-          </div>
-        </div>
-      </aside>
-
-      <main class="flex-1 max-w-2xl space-y-32 text-left">
-        <section id="pitch">
-          <h1 class="font-display text-7xl mb-12 tracking-tighter leading-none font-bold">HexaFootball</h1>
-          <h2 class="sidebar-label text-sea mb-4 uppercase">Pitch</h2>
-          <p class="text-2xl leading-relaxed text-foam italic border-l-4 border-sea pl-8 py-2">HexaFootball은 체스의 전략적 깊이와 축구의 감동을 결합한 턴제 축구 전략 게임입니다. 모든 패스, 움직임, 슛은 반사신경이 아닌 계산된 결정에 의해 이루어집니다.</p>
-          <div class="mt-12 space-y-8 text-white/60 text-lg leading-relaxed font-sans">
-            <p>HexaFootball은 체스와 같은 전술적 깊이와 축구의 드라마를 결합한 PC용 턴제 전략 게임입니다. 육각형(헥스) 그리드 기반의 경기장에서 진행되는 이 게임은 반사신경을 요하는 액션보다는 위치 선정, 예측, 그리고 계산된 결정에 초점을 맞춥니다.</p>
-            <p>이 게임은 싱글 플레이어와 멀티플레이어 모드를 모두 제공하며, 플레이어가 자신의 매니지먼트 스타일을 정의하고 스쿼드를 구축하며 장기적인 전략을 수립하는 커리어 모드를 포함하고 있습니다. 팀 정체성을 형성하는 것부터 온라인에서 인간 상대의 허를 찌르는 것까지, HexaFootball은 속도가 아닌 계획에 의해 움직이는 축구 경험을 선사합니다.</p>
-          </div>
-        </section>
-
-        <section id="history" class="space-y-6 text-left">
-          <h2 class="sidebar-label text-sea uppercase">개발 경위</h2>
-          <div class="space-y-6 text-white/60 text-lg leading-relaxed font-sans">
-            <p>HexaFootball은 전략 및 스포츠 게임에 깊은 관심을 가진 두 명의 게임 디자인 전공 학생이자 친구들의 열정적인 프로젝트로 시작되었습니다. 이 프로젝트는 "우리가 직접 플레이하고 싶은 축구 게임은 무엇일까?"라는 단순한 질문에서 시작되었습니다.</p>
-            <p>전술적 깊이와 사려 깊은 의사결정에 대한 공통된 애정을 바탕으로, 그들은 반사신경 기반의 게임플레이에서 벗어나 순수 전략을 지향하는 축구 경험을 만들기 위해 노력했습니다. 개발은 2025년 중반에 공식적으로 시작되었으며, 지속적인 반복 작업과 내부 플레이 테스트, 디자인 개선을 통해 HexaFootball은 PC용으로 제작된 독창적인 턴제 전술 축구 게임으로 진화했습니다.</p>
-          </div>
-        </section>
-
-        <section id="features" class="space-y-8 font-sans text-left">
-          <h2 class="sidebar-label text-sea uppercase">주요 특징</h2>
-          <ul class="feature-list">
-            <li>반사신경보다 전략, 위치 선정, 예측이 더 중요한 턴제 축구 게임플레이</li>
-            <li>축구를 체스와 같은 전술 보드판으로 변환하는 육각형 그리드 기반 경기장</li>
-            <li>보드 게임과 클래식 전략 시스템에서 영감을 받은 깊이 있는 전술적 의사결정</li>
-            <li>매니저 스타일 선택, 스쿼드 구축 및 장기 팀 개발이 포함된 커리어 모드</li>
-            <li>경쟁적인 전술 매치에서 실제 상대와 지략을 겨울 수 있는 멀티플레이어 모드</li>
-            <li>역할, 시너지, 위치 선정에 초점을 맞춘 팀 빌딩 및 선수 관리 시스템</li>
-            <li>계획과 분석을 위해 설계된 깨끗하고 가독성 높은 정보 중심 UI</li>
-            <li>사려 깊고 신중한 게임플레이를 즐기는 플레이어를 위한 PC 전용 경험</li>
-          </ul>
-        </section>
-
-        <section id="media" class="space-y-24 text-left">
-          <h2 class="sidebar-label text-sea uppercase">미디어 자산</h2>
-          
-          <div class="space-y-8 text-left">
-            <h3 class="font-display text-2xl font-bold">스크린샷</h3>
-            <div class="grid grid-cols-2 gap-4">
-              <img src="../../HexaFootball 1920x1080 Art.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="Art">
-              <img src="../../HexaFootball ScreenShot 1.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS1">
-              <img src="../../HexaFootball ScreenShot 2.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS2">
-              <img src="../../HexaFootball ScreenShot 3.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS3">
-              <img src="../../HexaFootball ScreenShot 4.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS4">
-              <img src="../../HexaFootball ScreenShot 5.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS5">
-            </div>
-          </div>
-
-          <div class="space-y-8 text-left">
-            <h3 class="font-display text-2xl font-bold">공식 트레일러</h3>
-            <div class="aspect-video rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-black">
-              <iframe class="w-full h-full" src="https://www.youtube.com/embed/NRQHUrkaNlQ" frameborder="0" allowfullscreen></iframe>
-            </div>
-          </div>
-
-          <div class="space-y-12 pt-12 border-t border-white/5 text-left">
-            <h3 class="font-display text-2xl font-bold">로고 및 브랜딩</h3>
-            <div class="grid grid-cols-2 gap-8 items-center max-w-md">
-              <img src="../../HexaFootball Logo.png" class="gallery-img h-24 w-auto object-contain" alt="HexaFootball Logo">
-              <img src="../../Taka Studio Frame Logo.png" class="gallery-img h-24 w-auto object-contain" alt="Taka Studio Logo">
-            </div>
-          </div>
-        </section>
-
-        <section id="contact" class="pb-20 text-left">
-          <h2 class="sidebar-label text-sea uppercase">문의하기</h2>
-          <p class="text-foam text-4xl font-display font-bold hover:text-white transition-colors cursor-pointer">info@takastudio.games</p>
-        </section>
-      </main>
-
-      <aside class="w-full lg:w-80 flex-shrink-0 lg:sticky lg:top-32">
-        <div class="space-y-6">
-          
-          <div class="bg-white/5 p-8 rounded-[2rem] border border-white/10 backdrop-blur-md shadow-2xl">
-            <h3 class="text-[11px] font-bold text-sea uppercase tracking-[0.4em] mb-8 text-center border-b border-white/5 pb-4">리소스</h3>
-            <div class="space-y-4">
-              <a href="../../All Media.zip" class="btn-download-primary">
-                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                <span>모든 미디어 다운로드</span>
-              </a>
-              
-              <div class="grid grid-cols-1 gap-3 pt-4 border-t border-white/5">
-                <a href="../../HexaFootball%20ScreenShots.zip" class="btn-download-secondary">
-                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                  <span>스크린샷 다운로드</span>
-                </a>
-                
-                <a href="../../Logos.zip" class="btn-download-secondary">
-                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                  <span>로고 자산</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="bg-white/5 p-8 rounded-[2rem] border border-white/10 text-center">
-            <span class="sidebar-label font-bold">트레일러 링크</span>
-            <a href="https://drive.google.com/file/d/1HEMj69HldlsF164n-C73Vx6qxNOc0wJ5/view?usp=drive_link" target="_blank" class="inline-flex items-center justify-center gap-2 text-white/40 hover:text-sea transition-all text-[10px] font-bold tracking-widest uppercase">
-              <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              Google Drive에서 보기
-            </a>
-          </div>
-
-        </div>
-      </aside>
-
-    </div>
-  </div>
-
-  <footer class="py-24 border-t border-white/5 text-center bg-navy">
-    <p class="text-white/10 text-[10px] uppercase tracking-[0.5em] font-bold font-sans">© 2026 Taka Studio • Istanbul</p>
-  </footer>
-
-  <div id="lightbox" class="fixed inset-0 bg-black/98 hidden items-center justify-center z-[110] p-4 cursor-zoom-out">
-    <img id="lightbox-img" src="" class="max-w-full max-h-full rounded-xl shadow-2xl transition-all duration-300">
-  </div>
-
-  <script>
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
-    document.querySelectorAll('.gallery-img').forEach(img => {
-      img.addEventListener('click', () => {
-        lightboxImg.src = img.src;
-        lightbox.classList.replace('hidden', 'flex');
-      });
-    });
-    lightbox.addEventListener('click', () => {
-      lightbox.classList.replace('flex', 'hidden');
-    });
-  </script>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://www.takastudio.games/" aria-label="Taka Studio 홈"><img src="/presskit/assets/mark.webp" alt="" width="44" height="42">Taka Studio</a>
+  <nav class="langs" aria-label="언어"><a href="/presskit/" lang="en">English</a><a href="/presskit/tr" lang="tr">Türkçe</a><a href="/presskit/es" lang="es">Español</a><a href="/presskit/pt" lang="pt">Português</a><a href="/presskit/jp" lang="ja">日本語</a><a href="/presskit/kr" lang="ko" aria-current=page>한국어</a><a href="/presskit/cn" lang="zh-CN">简体中文</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div><h1>HexaFootball <span>프레스 키트</span></h1>
+  <p>모든 패스와 드리블, 슛이 하나의 결정이 되는 PC용 턴제 축구 전략 게임입니다.</p>
+  <div class="actions"><a class="btn" href="/presskit/downloads/HexaFootball_press_kit.zip" download>전체 다운로드 <small>ZIP, 13 MB</small></a><a class="link" href="https://youtu.be/NRQHUrkaNlQ">트레일러 보기</a></div></div>
+  <img class="art" src="/presskit/assets/art.webp" width="1500" height="844" alt="HexaFootball">
+</div></section>
+<section class="facts" aria-labelledby="kr-f"><div class="wrap"><h2 id="kr-f">팩트시트</h2><dl><div><dt>개발 및 배급</dt><dd>Taka Studio</dd></div><div><dt>출시일</dt><dd>출시 예정</dd></div><div><dt>플랫폼</dt><dd><a href="https://store.steampowered.com/app/4347390/HexaFootball/">PC (Steam)</a></dd></div><div><dt>장르</dt><dd>턴제 스포츠 전략</dd></div><div><dt>모드</dt><dd>싱글 플레이 커리어, 온라인 1대1</dd></div><div><dt>지원 언어</dt><dd>한국어, 영어, 아랍어 등 14개 언어</dd></div><div><dt>웹사이트</dt><dd><a href="https://www.takastudio.games/">takastudio.games</a></dd></div></dl></div></section>
+<section class="desc" aria-labelledby="kr-d"><div class="wrap"><h2 id="kr-d">복사용 소개문</h2>
+  <div class="texts"><article><h3>짧은 소개</h3><div class="txt"><p>축구와 체스의 만남. 육각형 경기장에서 팀을 지휘하며 모든 패스와 드리블, 슛이 결정이 되는 턴제 경기를 펼치세요. d20과 선수 능력치로 경합에서 승리하고, 선데이 리그에서 정상까지 구단을 키우고, 온라인에서 친구에게 도전하세요.</p></div><button class="copy" data-done="복사했습니다">텍스트 복사</button></article>
+  <article><h3>긴 소개</h3><div class="txt"><p>HexaFootball은 육각형 경기장에서 즐기는 PC용 턴제 11대11 축구 게임입니다. 한 턴은 네 번의 공격, 다섯 번의 수비, 두 번의 보너스 행동으로 이어집니다. 행동 횟수는 팀 전체가 공유하며, 모든 행동은 실행하기 전에 성공 확률을 보여 줍니다.</p><p>두 선수가 맞붙으면 d20 굴림과 능력치로 승부가 갈립니다. 커리어 모드에서는 직접 구단을 창단해 선데이 리그에서 시작하고, 4단계 리그 피라미드를 올라갑니다. 온라인에서는 드래프트로 선수단을 꾸려 1대1로 겨룹니다.</p></div><button class="copy" data-done="복사했습니다">텍스트 복사</button></article></div></div></section>
+<section class="shots" aria-labelledby="kr-s"><div class="wrap"><h2 id="kr-s">스크린샷</h2><p>이미지를 선택하면 원본 크기 파일이 열립니다.</p><ul><li><a href="/presskit/downloads/HexaFootball_01_tactics.jpg" target="_blank"><img src="/presskit/assets/tactics.webp" alt="" loading="lazy" width="3840" height="2160"><span>이동 범위와 압박 구역</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_02_goal.jpg" target="_blank"><img src="/presskit/assets/goal.webp" alt="" loading="lazy" width="3840" height="2160"><span>골문 구석을 향한 슛</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_03_duel.jpg" target="_blank"><img src="/presskit/assets/duel.webp" alt="" loading="lazy" width="3840" height="2160"><span>공을 모는 선수</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_04_celebration.jpg" target="_blank"><img src="/presskit/assets/celebration.webp" alt="" loading="lazy" width="3840" height="2160"><span>골 세리머니</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_05_rain.jpg" target="_blank"><img src="/presskit/assets/rain.webp" alt="" loading="lazy" width="3840" height="2160"><span>비 내리는 야간 경기</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_06_stadium.jpg" target="_blank"><img src="/presskit/assets/stadium.webp" alt="" loading="lazy" width="3840" height="2160"><span>저녁 햇살 속 경기장</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_07_match.jpg" target="_blank"><img src="/presskit/assets/match.webp" alt="" loading="lazy" width="1799" height="886"><span>경기 화면</span><small>1799 × 886</small></a></li><li><a href="/presskit/downloads/HexaFootball_08_menu.jpg" target="_blank"><img src="/presskit/assets/menu.webp" alt="" loading="lazy" width="1718" height="1032"><span>메인 메뉴</span><small>1718 × 1032</small></a></li></ul></div></section>
+<section class="more"><div class="wrap"><div><h2>주요 특징</h2><ul class="feat"><li>육각형 경기장에서 펼치는 턴제 11대11 축구</li><li>공격, 수비, 보너스로 이어지는 턴과 팀 전체가 공유하는 행동 횟수</li><li>볼 탈취, 공중볼 경합, 슛은 d20과 선수 능력치로 결정</li><li>파울, 카드, 오프사이드, 세트피스, 교체를 갖춘 축구 규칙</li><li>커리어 모드: 구단을 창단하고 네 개의 리그를 승격</li><li>빠른 드래프트, 이적 시장, 포메이션, 유니폼을 갖춘 온라인 1대1</li><li>LED 광고판과 살아 있는 관중이 있는 경기장에서 펼쳐지는 낮, 밤, 비 경기</li></ul></div><div><h2>개발 이야기</h2><p>HexaFootball은 게임 디자인을 공부하던 두 친구의 열정에서 시작되었습니다. 출발점은 “우리가 직접 하고 싶은 축구 게임은 어떤 모습일까?”라는 단순한 질문이었습니다.</p><p>개발은 2025년 중반에 공식적으로 시작되었습니다. 꾸준한 개선과 내부 플레이 테스트, 디자인 작업을 거쳐 PC용 턴제 전술 축구 게임으로 성장했습니다.</p><p>스튜디오 이름은 튀르키예 흑해 연안의 작은 전통 배 ‘타카’에서 따왔습니다. 탐험과 끈기, 손으로 만든 것의 가치를 상징합니다.</p></div></div></section>
+<section class="logos" aria-labelledby="kr-l"><div class="wrap"><div class="row"><h2 id="kr-l">로고 및 키 아트</h2><a class="link" href="/presskit/downloads/HexaFootball_logos.zip" download>로고 다운로드 (ZIP, 6 MB)</a></div><ul><li class="l-taka"><a href="/presskit/downloads/Taka_Studio_logo.png" target="_blank"><img src="/presskit/assets/taka.webp" alt="" loading="lazy"><span>Taka Studio 로고</span></a></li><li class="l-hexa"><a href="/presskit/downloads/HexaFootball_logo.png" target="_blank"><img src="/presskit/assets/hexa.webp" alt="" loading="lazy"><span>HexaFootball 로고</span></a></li><li class="l-art"><a href="/presskit/downloads/HexaFootball_key_art_1920x1080.png" target="_blank"><img src="/presskit/assets/art.webp" alt="" loading="lazy"><span>키 아트(가로)</span></a></li><li class="l-tall"><a href="/presskit/downloads/HexaFootball_key_art_748x896.png" target="_blank"><img src="/presskit/assets/tall.webp" alt="" loading="lazy"><span>키 아트(세로)</span></a></li></ul></div></section>
+<section class="contact"><div class="wrap"><h2>언론 문의</h2><p>인터뷰, 게임 키 또는 이 페이지에 없는 자료가 필요하면 연락해 주세요.</p><a class="mail" href="mailto:info@takastudio.games">info@takastudio.games</a></div></section>
+</main>
+<footer><div class="wrap"><p>© 2026 Taka Studio</p><ul><li><a href="https://store.steampowered.com/app/4347390/HexaFootball/">Steam</a></li><li><a href="https://discord.gg/9uWpzF4U">Discord</a></li><li><a href="https://x.com/takastudiogames">X</a></li><li><a href="https://www.linkedin.com/company/taka-game-studio">LinkedIn</a></li></ul></div></footer>
+<script src="/presskit/assets/press.js"></script>
 </body>
 </html>

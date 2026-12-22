@@ -1,247 +1,50 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>HexaFootball Press Kit — Taka Studio</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: { navy: '#0C1B2A', sea: '#0E6E6E', sand: '#E5D3B3', foam: '#CFE7E4' },
-          fontFamily: { 
-            display: ['Outfit', 'sans-serif'], 
-            sans: ['Inter', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'sans-serif'] 
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    html { scroll-behavior: smooth; }
-    .grain::before {
-      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .08; z-index: 10;
-      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="4" /></filter><rect width="100%" height="100%" filter="url(%23n)" opacity=".3"/></svg>');
-      mix-blend-mode: overlay;
-    }
-    section { scroll-margin-top: 140px; }
-    .gallery-img { cursor: zoom-in; transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
-    .gallery-img:hover { opacity: 0.9; transform: scale(1.02); }
-    
-    .feature-list li { position: relative; padding-left: 1.5rem; margin-bottom: 0.75rem; color: rgba(255,255,255,0.8); line-height: 1.6; font-size: 1rem; }
-    .feature-list li::before { content: "●"; position: absolute; left: 0; color: #0E6E6E; font-size: 0.8rem; top: 0.1rem; }
-    
-    .btn-download-primary { @apply flex flex-row items-center justify-center gap-3 bg-sea hover:bg-white hover:text-navy text-white px-6 py-5 rounded-2xl text-[11px] font-bold tracking-[0.15em] transition-all duration-300 shadow-xl shadow-sea/20 active:scale-[0.98] uppercase w-full; }
-    .btn-download-secondary { @apply flex flex-row items-center justify-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 text-white px-6 py-4 rounded-2xl text-[10px] font-bold tracking-[0.1em] transition-all duration-300 active:scale-[0.98] uppercase w-full; }
-    
-    .sidebar-label { @apply text-[10px] font-bold text-sea uppercase tracking-[0.3em] mb-1.5 block opacity-80; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HexaFootball Basın kiti | Taka Studio</title>
+<meta name="description" content="Her pasın, çalımın ve şutun bir karar olduğu, PC için sıra tabanlı futbol strateji oyunu.">
+<link rel="canonical" href="https://www.takastudio.games/presskit/tr">
+<link rel="alternate" hreflang="en" href="https://www.takastudio.games/presskit">
+<link rel="alternate" hreflang="tr" href="https://www.takastudio.games/presskit/tr">
+<link rel="alternate" hreflang="es" href="https://www.takastudio.games/presskit/es">
+<link rel="alternate" hreflang="pt" href="https://www.takastudio.games/presskit/pt">
+<link rel="alternate" hreflang="ja" href="https://www.takastudio.games/presskit/jp">
+<link rel="alternate" hreflang="ko" href="https://www.takastudio.games/presskit/kr">
+<link rel="alternate" hreflang="zh-CN" href="https://www.takastudio.games/presskit/cn">
+<link rel="alternate" hreflang="x-default" href="https://www.takastudio.games/presskit">
+<meta property="og:title" content="HexaFootball Basın kiti">
+<meta property="og:description" content="Her pasın, çalımın ve şutun bir karar olduğu, PC için sıra tabanlı futbol strateji oyunu.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.takastudio.games/presskit/downloads/HexaFootball_key_art_1920x1080.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D1B29">
+<link rel="icon" href="/TakaIcon.ico">
+<link rel="stylesheet" href="/presskit/assets/press.css">
 </head>
-
-<body class="bg-navy text-white antialiased font-sans grain pt-20">
-
-  <header class="fixed top-0 left-0 w-full z-[100] bg-navy border-b border-white/10 shadow-2xl">
-    <div class="max-w-[1500px] mx-auto px-6 py-4 flex justify-between items-center text-[10px] font-bold tracking-[0.2em] uppercase">
-      <a href="https://takastudio.games" class="flex items-center gap-2 hover:text-sea transition-all group">
-        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
-        ANA SAYFA
-      </a>
-      <nav class="flex gap-4 items-center">
-        <a href="https://www.takastudio.games/presskit" class="text-white/40 hover:text-sea">ENGLISH</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/tr" class="text-white">TÜRKÇE</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/es" class="text-white/40 hover:text-sea">ESPAÑOL</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/pt" class="text-white/40 hover:text-sea">PORTUGUÊS</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/jp" class="text-white/40 hover:text-sea">日本語</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/kr" class="text-white/40 hover:text-sea">한국어</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/cn" class="text-white/40 hover:text-sea">简体中文</a>
-      </nav>
-    </div>
-  </header>
-
-  <div class="w-full aspect-[4/1] overflow-hidden relative border-b border-white/10">
-    <img src="../../HexaFootball_Twitter_Cover.png" class="w-full h-full object-cover" alt="HexaFootball">
-    <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/20 to-transparent"></div>
-  </div>
-
-  <div class="max-w-[1500px] mx-auto px-6 mt-16 relative z-20 pb-40">
-    <div class="flex flex-col lg:flex-row gap-8 xl:gap-14 justify-center items-start">
-      
-      <aside class="w-full lg:w-56 flex-shrink-0 lg:sticky lg:top-32">
-        <div class="space-y-8">
-          <div class="rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
-            <img src="../../HexaFootball 748x896 Art.png" class="w-full h-auto" alt="Art">
-          </div>
-          <nav class="flex flex-col space-y-1 text-[10px] font-bold tracking-[0.2em] uppercase text-white/20">
-            <a href="#pitch" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">PITCH</a>
-            <a href="#history" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">TARİHÇE</a>
-            <a href="#features" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">ÖZELLİKLER</a>
-            <a href="#media" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all text-sea">MEDYA</a>
-            <a href="#contact" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">İLETİŞİM</a>
-          </nav>
-        </div>
-      </aside>
-
-      <aside class="w-full lg:w-60 flex-shrink-0 lg:sticky lg:top-32">
-        <div>
-          <h2 class="font-display text-2xl mb-8 border-b border-sea/30 pb-3 uppercase tracking-wider font-bold">Künye</h2>
-          <div class="space-y-8 text-sm">
-            <div>
-              <span class="sidebar-label">Geliştirici</span>
-              <p class="text-white/80">Taka Studio<br><span class="opacity-40 text-[11px] font-normal">İstanbul, Türkiye</span></p>
-            </div>
-            <div>
-              <span class="sidebar-label">Çıkış Tarihi</span>
-              <p class="text-white/80 font-bold">Planlanan: 2026 Q3</p>
-            </div>
-            <div>
-              <span class="sidebar-label">Platformlar</span>
-              <p class="text-white/80 underline decoration-white/10 underline-offset-4">PC (Steam)</p>
-            </div>
-            <div class="flex flex-col">
-              <span class="sidebar-label">Web Sitesi</span>
-              <a href="https://takastudio.games" target="_blank" class="text-sea hover:text-white transition underline decoration-sea/30 underline-offset-8">takastudio.games</a>
-            </div>
-          </div>
-        </div>
-      </aside>
-
-      <main class="flex-1 max-w-2xl space-y-32 text-left">
-        <section id="pitch">
-          <h1 class="font-display text-7xl mb-12 tracking-tighter leading-none font-bold">HexaFootball</h1>
-          <h2 class="sidebar-label text-sea mb-4 uppercase">Pitch</h2>
-          <p class="text-2xl leading-relaxed text-foam italic border-l-4 border-sea pl-8 py-2">HexaFootball, satrancın taktiksel derinliği ile futbolun duygusal yoğunluğunu birleştiren, sıra tabanlı bir futbol strateji oyunudur. Her pas, hareket ve şut, reflekslerden ziyade hesaplanmış bir karardır.</p>
-          <div class="mt-12 space-y-8 text-white/60 text-lg leading-relaxed font-sans">
-            <p>HexaFootball, futbolun dramını satranç benzeri taktiksel bir derinlikle harmanlayan, PC için geliştirilmiş sıra tabanlı bir futbol strateji oyunudur. Altıgen ızgara tabanlı bir sahada oynanan oyun, hızlı refleksler yerine konumlandırma, öngörü ve stratejik kararlara odaklanır.</p>
-            <p>Oyun, oyuncuların kendi menajerlik stillerini belirlediği, kadrolarını kurduğu ve uzun vadeli stratejiler geliştirdiği bir kariyer modunun yanı sıra tek oyunculu ve çok oyunculu modlar sunar. Takım kimliğini oluşturmaktan çevrimiçi rakipleri alt etmeye kadar HexaFootball, hıza değil planlamaya dayalı bir futbol deneyimi sunar.</p>
-          </div>
-        </section>
-
-        <section id="history" class="space-y-6 text-left">
-          <h2 class="sidebar-label text-sea uppercase">Tarihçe</h2>
-          <div class="space-y-6 text-white/60 text-lg leading-relaxed font-sans">
-            <p>HexaFootball, iki oyun tasarımı öğrencisi ve arkadaşın strateji ve spor oyunlarına olan derin ilgisinden doğan bir tutku projesi olarak başladı. Proje basit bir soruyla yola çıktı: "Kendi oynamak isteyeceğimiz futbol oyunu nasıl olurdu?"</p>
-            <p>Taktiksel derinlik ve düşünceli karar verme sürecine olan ortak sevgilerinden güç alarak, refleks tabanlı oynanıştan uzaklaşıp saf stratejiye odaklanan bir futbol deneyimi yaratmaya karar verdiler. Geliştirme süreci resmi olarak 2025'in ortalarında başladı ve sürekli yinelemeler, iç testler ve tasarım iyileştirmeleriyle HexaFootball, PC için özel olarak tasarlanmış özgün bir sıra tabanlı taktiksel futbol deneyimine dönüştü.</p>
-          </div>
-        </section>
-
-        <section id="features" class="space-y-8 font-sans text-left">
-          <h2 class="sidebar-label text-sea uppercase">Özellikler</h2>
-          <ul class="feature-list">
-            <li>Reflekslerden ziyade strateji, konumlandırma ve öngörünün önemli olduğu sıra tabanlı oynanış</li>
-            <li>Futbolu satranç benzeri taktiksel bir tahtaya dönüştüren altıgen ızgara sistemli saha</li>
-            <li>Masa oyunlarından ve klasik strateji sistemlerinden esinlenen derin taktiksel karar verme</li>
-            <li>Menajerlik tarzı seçimleri, kadro kurma ve uzun vadeli takım geliştirme içeren Kariyer Modu</li>
-            <li>Rekabetçi taktiksel maçlarda gerçek rakipleri alt etmenizi sağlayan Çok Oyunculu Mod</li>
-            <li>Roller, sinerji ve konumlandırmaya odaklanan takım kurma ve oyuncu yönetim sistemleri</li>
-            <li>Planlama ve analiz için tasarlanmış temiz, okunabilir ve bilgi odaklı arayüz</li>
-            <li>Düşünceli ve planlı oyun oynamayı sevenler için tasarlanmış, PC'ye özel bir deneyim</li>
-          </ul>
-        </section>
-
-        <section id="media" class="space-y-24">
-          <h2 class="sidebar-label text-sea uppercase">Medya Dosyaları</h2>
-          
-          <div class="space-y-8">
-            <h3 class="font-display text-2xl font-bold">Ekran Görüntüleri</h3>
-            <div class="grid grid-cols-2 gap-4">
-              <img src="../../HexaFootball 1920x1080 Art.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="Art">
-              <img src="../../HexaFootball ScreenShot 1.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS1">
-              <img src="../../HexaFootball ScreenShot 2.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS2">
-              <img src="../../HexaFootball ScreenShot 3.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS3">
-              <img src="../../HexaFootball ScreenShot 4.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS4">
-              <img src="../../HexaFootball ScreenShot 5.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS5">
-            </div>
-          </div>
-
-          <div class="space-y-8">
-            <h3 class="font-display text-2xl font-bold">Resmi Fragman</h3>
-            <div class="aspect-video rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-black">
-              <iframe class="w-full h-full" src="https://www.youtube.com/embed/NRQHUrkaNlQ" frameborder="0" allowfullscreen></iframe>
-            </div>
-          </div>
-
-          <div class="space-y-12 pt-12 border-t border-white/5 text-left">
-            <h3 class="font-display text-2xl font-bold">Logolar ve Marka</h3>
-            <div class="grid grid-cols-2 gap-8 items-center max-w-md">
-              <img src="../../HexaFootball Logo.png" class="gallery-img h-24 w-auto object-contain" alt="HexaFootball Logo">
-              <img src="../../Taka Studio Frame Logo.png" class="gallery-img h-24 w-auto object-contain" alt="Taka Studio Logo">
-            </div>
-          </div>
-        </section>
-
-        <section id="contact" class="pb-20">
-          <h2 class="sidebar-label text-sea uppercase">İletişim</h2>
-          <p class="text-foam text-4xl font-display font-bold hover:text-white transition-colors cursor-pointer">info@takastudio.games</p>
-        </section>
-      </main>
-
-      <aside class="w-full lg:w-80 flex-shrink-0 lg:sticky lg:top-32">
-        <div class="space-y-6">
-          <div class="bg-white/5 p-8 rounded-[2rem] border border-white/10 backdrop-blur-md shadow-2xl">
-            <h3 class="text-[11px] font-bold text-sea uppercase tracking-[0.4em] mb-8 text-center border-b border-white/5 pb-4">Kaynaklar</h3>
-            <div class="space-y-4">
-              <a href="../../All Media.zip" class="btn-download-primary">
-                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                <span>TÜM MEDYAYI İNDİR</span>
-              </a>
-              <div class="grid grid-cols-1 gap-3 pt-4 border-t border-white/5">
-                <a href="../../HexaFootball%20ScreenShots.zip" class="btn-download-secondary">
-                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                  <span>EKRAN GÖRÜNTÜLERİ</span>
-                </a>
-                <a href="../../Logos.zip" class="btn-download-secondary">
-                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                  <span>LOGOLAR</span>
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="bg-white/5 p-8 rounded-[2rem] border border-white/10 text-center">
-            <span class="sidebar-label font-bold">Fragman Bağlantısı</span>
-            <a href="https://drive.google.com/file/d/1HEMj69HldlsF164n-C73Vx6qxNOc0wJ5/view?usp=drive_link" target="_blank" class="inline-flex items-center justify-center gap-2 text-white/40 hover:text-sea transition-all text-[10px] font-bold tracking-widest uppercase">
-              <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              Google Drive'da Görüntüle
-            </a>
-          </div>
-        </div>
-      </aside>
-
-    </div>
-  </div>
-
-  <footer class="py-24 border-t border-white/5 text-center bg-navy">
-    <p class="text-white/10 text-[10px] uppercase tracking-[0.5em] font-bold font-sans">© 2026 Taka Studio • İstanbul</p>
-  </footer>
-
-  <div id="lightbox" class="fixed inset-0 bg-black/98 hidden items-center justify-center z-[110] p-4 cursor-zoom-out">
-    <img id="lightbox-img" src="" class="max-w-full max-h-full rounded-xl shadow-2xl transition-all duration-300">
-  </div>
-
-  <script>
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
-    document.querySelectorAll('.gallery-img').forEach(img => {
-      img.addEventListener('click', () => {
-        lightboxImg.src = img.src;
-        lightbox.classList.replace('hidden', 'flex');
-      });
-    });
-    lightbox.addEventListener('click', () => {
-      lightbox.classList.replace('flex', 'hidden');
-    });
-  </script>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://www.takastudio.games/" aria-label="Taka Studio ana sayfa"><img src="/presskit/assets/mark.webp" alt="" width="44" height="42">Taka Studio</a>
+  <nav class="langs" aria-label="Dil"><a href="/presskit/" lang="en">English</a><a href="/presskit/tr" lang="tr" aria-current=page>Türkçe</a><a href="/presskit/es" lang="es">Español</a><a href="/presskit/pt" lang="pt">Português</a><a href="/presskit/jp" lang="ja">日本語</a><a href="/presskit/kr" lang="ko">한국어</a><a href="/presskit/cn" lang="zh-CN">简体中文</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div><h1>HexaFootball <span>Basın kiti</span></h1>
+  <p>Her pasın, çalımın ve şutun bir karar olduğu, PC için sıra tabanlı futbol strateji oyunu.</p>
+  <div class="actions"><a class="btn" href="/presskit/downloads/HexaFootball_press_kit.zip" download>Tümünü indir <small>ZIP, 13 MB</small></a><a class="link" href="https://youtu.be/NRQHUrkaNlQ">Fragmanı izle</a></div></div>
+  <img class="art" src="/presskit/assets/art.webp" width="1500" height="844" alt="HexaFootball">
+</div></section>
+<section class="facts" aria-labelledby="tr-f"><div class="wrap"><h2 id="tr-f">Künye</h2><dl><div><dt>Geliştirici ve yayıncı</dt><dd>Taka Studio</dd></div><div><dt>Çıkış tarihi</dt><dd>Yakında</dd></div><div><dt>Platform</dt><dd><a href="https://store.steampowered.com/app/4347390/HexaFootball/">PC (Steam)</a></dd></div><div><dt>Tür</dt><dd>Sıra tabanlı spor stratejisi</dd></div><div><dt>Modlar</dt><dd>Tek oyunculu kariyer, çevrimiçi 1’e 1</dd></div><div><dt>Diller</dt><dd>Türkçe, İngilizce ve Arapça dahil 14 dil</dd></div><div><dt>Web sitesi</dt><dd><a href="https://www.takastudio.games/">takastudio.games</a></dd></div></dl></div></section>
+<section class="desc" aria-labelledby="tr-d"><div class="wrap"><h2 id="tr-d">Kopyalanabilir tanıtım metinleri</h2>
+  <div class="texts"><article><h3>Kısa</h3><div class="txt"><p>Futbol satrançla buluşuyor. Altıgen sahada takımını yönet; her pasın, çalımın ve şutun bir karar olduğu sıra tabanlı maçlara çık. İkili mücadeleleri d20 zarı ve oyuncularının özellikleriyle kazan, kulübünü Pazar Ligi’nden zirveye taşı ve arkadaşlarına çevrimiçi meydan oku.</p></div><button class="copy" data-done="Kopyalandı">Metni kopyala</button></article>
+  <article><h3>Uzun</h3><div class="txt"><p>HexaFootball, altıgen bir sahada oynanan, PC için sıra tabanlı 11’e 11 futbol oyunudur. Her tur üç bölümden oluşur: dört hamleyle hücum, beş hamleyle savunma ve iki hamlelik bonus. Hamleleri tüm takım paylaşır ve her aksiyonun başarı şansı, oynanmadan önce ekranda görünür.</p><p>İki oyuncu karşılaştığında sonucu d20 zarı ve oyuncuların özellikleri belirler. Kariyer modunda kendi kulübünüzü kurar, Pazar Ligi’nden başlayıp dört kademeli lig piramidini tırmanırsınız. Çevrimiçi modda ise kadronuzu seçip 1’e 1 oynarsınız.</p></div><button class="copy" data-done="Kopyalandı">Metni kopyala</button></article></div></div></section>
+<section class="shots" aria-labelledby="tr-s"><div class="wrap"><h2 id="tr-s">Ekran görüntüleri</h2><p>Tam boyutlu dosyayı açmak için bir görsel seçin.</p><ul><li><a href="/presskit/downloads/HexaFootball_01_tactics.jpg" target="_blank"><img src="/presskit/assets/tactics.webp" alt="" loading="lazy" width="3840" height="2160"><span>Hareket ve baskı alanları</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_02_goal.jpg" target="_blank"><img src="/presskit/assets/goal.webp" alt="" loading="lazy" width="3840" height="2160"><span>Doksana giden şut</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_03_duel.jpg" target="_blank"><img src="/presskit/assets/duel.webp" alt="" loading="lazy" width="3840" height="2160"><span>Top ayağında</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_04_celebration.jpg" target="_blank"><img src="/presskit/assets/celebration.webp" alt="" loading="lazy" width="3840" height="2160"><span>Gol sevinci</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_05_rain.jpg" target="_blank"><img src="/presskit/assets/rain.webp" alt="" loading="lazy" width="3840" height="2160"><span>Yağmur altında gece maçı</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_06_stadium.jpg" target="_blank"><img src="/presskit/assets/stadium.webp" alt="" loading="lazy" width="3840" height="2160"><span>Akşam ışığında stadyum</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_07_match.jpg" target="_blank"><img src="/presskit/assets/match.webp" alt="" loading="lazy" width="1799" height="886"><span>Maç ekranı</span><small>1799 × 886</small></a></li><li><a href="/presskit/downloads/HexaFootball_08_menu.jpg" target="_blank"><img src="/presskit/assets/menu.webp" alt="" loading="lazy" width="1718" height="1032"><span>Ana menü</span><small>1718 × 1032</small></a></li></ul></div></section>
+<section class="more"><div class="wrap"><div><h2>Özellikler</h2><ul class="feat"><li>Altıgen sahada sıra tabanlı 11’e 11 futbol</li><li>Hücum, savunma ve bonustan oluşan turlar; tüm takımın paylaştığı hamleler</li><li>Top çalma, hava topu ve şutlarda d20 zarı ile oyuncu özellikleri belirleyici</li><li>Eksiksiz futbol kuralları: faul, kart, ofsayt, duran top ve oyuncu değişikliği</li><li>Kariyer modu: kulübünü kur, dört ligi tırman</li><li>Hızlı kadro seçimi, transfer pazarı, diziliş ve formalarla çevrimiçi 1’e 1</li><li>LED panolu, canlı tribünlü stadyumlarda gündüz, gece ve yağmur</li></ul></div><div><h2>Hikâyemiz</h2><p>HexaFootball, oyun tasarımı okuyan iki arkadaşın tutku projesi olarak başladı. Çıkış noktası basit bir soruydu: “Kendi oynamak isteyeceğimiz futbol oyunu nasıl olurdu?”</p><p>Geliştirme resmi olarak 2025’in ortasında başladı. Sürekli denemeler, iç testler ve tasarım çalışmalarıyla PC için sıra tabanlı bir taktik futbol oyununa dönüştü.</p><p>Stüdyo adını, Karadeniz kıyılarının küçük geleneksel teknesi takadan alıyor. Taka bizim için keşfi, dayanıklılığı ve el emeğini simgeliyor.</p></div></div></section>
+<section class="logos" aria-labelledby="tr-l"><div class="wrap"><div class="row"><h2 id="tr-l">Logolar ve ana görseller</h2><a class="link" href="/presskit/downloads/HexaFootball_logos.zip" download>Logoları indir (ZIP, 6 MB)</a></div><ul><li class="l-taka"><a href="/presskit/downloads/Taka_Studio_logo.png" target="_blank"><img src="/presskit/assets/taka.webp" alt="" loading="lazy"><span>Taka Studio logosu</span></a></li><li class="l-hexa"><a href="/presskit/downloads/HexaFootball_logo.png" target="_blank"><img src="/presskit/assets/hexa.webp" alt="" loading="lazy"><span>HexaFootball logosu</span></a></li><li class="l-art"><a href="/presskit/downloads/HexaFootball_key_art_1920x1080.png" target="_blank"><img src="/presskit/assets/art.webp" alt="" loading="lazy"><span>Ana görsel, yatay</span></a></li><li class="l-tall"><a href="/presskit/downloads/HexaFootball_key_art_748x896.png" target="_blank"><img src="/presskit/assets/tall.webp" alt="" loading="lazy"><span>Ana görsel, dikey</span></a></li></ul></div></section>
+<section class="contact"><div class="wrap"><h2>Basın iletişimi</h2><p>Röportaj, oyun anahtarı ya da burada bulamadığınız her şey için bize yazın.</p><a class="mail" href="mailto:info@takastudio.games">info@takastudio.games</a></div></section>
+</main>
+<footer><div class="wrap"><p>© 2026 Taka Studio</p><ul><li><a href="https://store.steampowered.com/app/4347390/HexaFootball/">Steam</a></li><li><a href="https://discord.gg/9uWpzF4U">Discord</a></li><li><a href="https://x.com/takastudiogames">X</a></li><li><a href="https://www.linkedin.com/company/taka-game-studio">LinkedIn</a></li></ul></div></footer>
+<script src="/presskit/assets/press.js"></script>
 </body>
 </html>

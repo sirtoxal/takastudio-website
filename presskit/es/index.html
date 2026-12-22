@@ -1,254 +1,50 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>HexaFootball Press Kit — Taka Studio</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: { navy: '#0C1B2A', sea: '#0E6E6E', sand: '#E5D3B3', foam: '#CFE7E4' },
-          fontFamily: { 
-            display: ['Outfit', 'sans-serif'], 
-            sans: ['Inter', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'sans-serif'] 
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    html { scroll-behavior: smooth; }
-    .grain::before {
-      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .08; z-index: 10;
-      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="4" /></filter><rect width="100%" height="100%" filter="url(%23n)" opacity=".3"/></svg>');
-      mix-blend-mode: overlay;
-    }
-    section { scroll-margin-top: 140px; }
-    .gallery-img { cursor: zoom-in; transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
-    .gallery-img:hover { opacity: 0.9; transform: scale(1.02); }
-    
-    .feature-list li { position: relative; padding-left: 1.5rem; margin-bottom: 0.75rem; color: rgba(255,255,255,0.8); line-height: 1.6; font-size: 1rem; }
-    .feature-list li::before { content: "●"; position: absolute; left: 0; color: #0E6E6E; font-size: 0.8rem; top: 0.1rem; }
-    
-    /* Diseño de botones: Icono a la izquierda */
-    .btn-download-primary { @apply flex flex-row items-center justify-center gap-3 bg-sea hover:bg-white hover:text-navy text-white px-6 py-5 rounded-2xl text-[11px] font-bold tracking-[0.15em] transition-all duration-300 shadow-xl shadow-sea/20 active:scale-[0.98] uppercase w-full; }
-    .btn-download-secondary { @apply flex flex-row items-center justify-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 text-white px-6 py-4 rounded-2xl text-[10px] font-bold tracking-[0.1em] transition-all duration-300 active:scale-[0.98] uppercase w-full; }
-    
-    .sidebar-label { @apply text-[10px] font-bold text-sea uppercase tracking-[0.3em] mb-1.5 block opacity-80; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HexaFootball Kit de prensa | Taka Studio</title>
+<meta name="description" content="Un juego de estrategia futbolística por turnos para PC en el que cada pase, regate y tiro es una decisión.">
+<link rel="canonical" href="https://www.takastudio.games/presskit/es">
+<link rel="alternate" hreflang="en" href="https://www.takastudio.games/presskit">
+<link rel="alternate" hreflang="tr" href="https://www.takastudio.games/presskit/tr">
+<link rel="alternate" hreflang="es" href="https://www.takastudio.games/presskit/es">
+<link rel="alternate" hreflang="pt" href="https://www.takastudio.games/presskit/pt">
+<link rel="alternate" hreflang="ja" href="https://www.takastudio.games/presskit/jp">
+<link rel="alternate" hreflang="ko" href="https://www.takastudio.games/presskit/kr">
+<link rel="alternate" hreflang="zh-CN" href="https://www.takastudio.games/presskit/cn">
+<link rel="alternate" hreflang="x-default" href="https://www.takastudio.games/presskit">
+<meta property="og:title" content="HexaFootball Kit de prensa">
+<meta property="og:description" content="Un juego de estrategia futbolística por turnos para PC en el que cada pase, regate y tiro es una decisión.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.takastudio.games/presskit/downloads/HexaFootball_key_art_1920x1080.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D1B29">
+<link rel="icon" href="/TakaIcon.ico">
+<link rel="stylesheet" href="/presskit/assets/press.css">
 </head>
-
-<body class="bg-navy text-white antialiased font-sans grain pt-20">
-
-  <header class="fixed top-0 left-0 w-full z-[100] bg-navy border-b border-white/10 shadow-2xl">
-    <div class="max-w-[1500px] mx-auto px-6 py-4 flex justify-between items-center text-[10px] font-bold tracking-[0.2em] uppercase">
-      <a href="https://takastudio.games" class="flex items-center gap-2 hover:text-sea transition-all group">
-        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
-        INICIO
-      </a>
-      <nav class="flex gap-4 items-center">
-        <a href="https://www.takastudio.games/presskit" class="text-white/40 hover:text-sea">ENGLISH</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/tr" class="text-white/40 hover:text-sea">TÜRKÇE</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/es" class="text-white">ESPAÑOL</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/pt" class="text-white/40 hover:text-sea">PORTUGUÊS</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/jp" class="text-white/40 hover:text-sea">日本語</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/kr" class="text-white/40 hover:text-sea">한국어</a>
-        <span class="opacity-10">|</span>
-        <a href="https://www.takastudio.games/presskit/cn" class="text-white/40 hover:text-sea">简体中文</a>
-      </nav>
-    </div>
-  </header>
-
-  <div class="w-full aspect-[4/1] overflow-hidden relative border-b border-white/10">
-    <img src="../../HexaFootball_Twitter_Cover.png" class="w-full h-full object-cover" alt="HexaFootball">
-    <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/20 to-transparent"></div>
-  </div>
-
-  <div class="max-w-[1500px] mx-auto px-6 mt-16 relative z-20 pb-40">
-    <div class="flex flex-col lg:flex-row gap-8 xl:gap-14 justify-center items-start">
-      
-      <aside class="w-full lg:w-56 flex-shrink-0 lg:sticky lg:top-32">
-        <div class="space-y-8">
-          <div class="rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
-            <img src="../../HexaFootball 748x896 Art.png" class="w-full h-auto" alt="Art">
-          </div>
-          <nav class="flex flex-col space-y-1 text-[10px] font-bold tracking-[0.2em] uppercase text-white/20">
-            <a href="#pitch" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">PITCH</a>
-            <a href="#history" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">HISTORIA</a>
-            <a href="#features" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">CARACTERÍSTICAS</a>
-            <a href="#media" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all text-sea">MULTIMEDIA</a>
-            <a href="#contact" class="py-3 px-4 hover:text-sea hover:bg-white/5 rounded-xl transition-all">CONTACTO</a>
-          </nav>
-        </div>
-      </aside>
-
-      <aside class="w-full lg:w-60 flex-shrink-0 lg:sticky lg:top-32">
-        <div>
-          <h2 class="font-display text-2xl mb-8 border-b border-sea/30 pb-3 uppercase tracking-wider font-bold">Ficha Técnica</h2>
-          <div class="space-y-8 text-sm">
-            <div>
-              <span class="sidebar-label">Desarrollador</span>
-              <p class="text-white/80">Taka Studio<br><span class="opacity-40 text-[11px] font-normal">Estambul, Turquía</span></p>
-            </div>
-            <div>
-              <span class="sidebar-label">Lanzamiento</span>
-              <p class="text-white/80 font-bold">Planeado: 2026 Q3</p>
-            </div>
-            <div>
-              <span class="sidebar-label">Plataformas</span>
-              <p class="text-white/80 underline decoration-white/10 underline-offset-4">PC (Steam)</p>
-            </div>
-            <div class="flex flex-col">
-              <span class="sidebar-label">Sitio Web</span>
-              <a href="https://takastudio.games" target="_blank" class="text-sea hover:text-white transition underline decoration-sea/30 underline-offset-8">takastudio.games</a>
-            </div>
-          </div>
-        </div>
-      </aside>
-
-      <main class="flex-1 max-w-2xl space-y-32 text-left">
-        <section id="pitch">
-          <h1 class="font-display text-7xl mb-12 tracking-tighter leading-none font-bold">HexaFootball</h1>
-          <h2 class="sidebar-label text-sea mb-4 uppercase">Pitch</h2>
-          <p class="text-2xl leading-relaxed text-foam italic border-l-4 border-sea pl-8 py-2">HexaFootball es un juego de estrategia de fútbol por turnos que combina la profundidad táctica del ajedrez con la intensidad emocional del fútbol. Cada pase, movimiento y tiro es una decisión calculada en lugar de una prueba de reflejos.</p>
-          <div class="mt-12 space-y-8 text-white/60 text-lg leading-relaxed font-sans">
-            <p>HexaFootball es un juego de estrategia de fútbol por turnos para PC que combina la profundidad táctica del ajedrez con el drama del fútbol. Jugado en un campo basado en hexágonos, el juego se centra en el posicionamiento, la previsión y las decisiones calculadas en lugar de la acción basada en reflejos.</p>
-            <p>El juego cuenta con modos para un solo jugador y multijugador, incluyendo un modo carrera donde los jugadores definen su estilo de gestión, construyen su plantilla y desarrollan estrategias a largo plazo. Desde dar forma a la identidad de tu equipo hasta superar tácticamente a oponentes reales en línea, HexaFootball ofrece una experiencia futbolística impulsada por la planificación, no por la velocidad.</p>
-          </div>
-        </section>
-
-        <section id="history" class="space-y-6 text-left">
-          <h2 class="sidebar-label text-sea uppercase">Historia</h2>
-          <div class="space-y-6 text-white/60 text-lg leading-relaxed font-sans">
-            <p>Hexafootball comenzó como un proyecto apasionado entre dos amigos estudiantes de diseño de videojuegos, nacido de su profundo interés en los juegos de estrategia y deportes. El proyecto empezó con una pregunta sencilla: "¿Qué tipo de juego de fútbol nos gustaría jugar a nosotros mismos?"</p>
-            <p>Impulsados por un amor compartido por la profundidad táctica y decisiones meditadas, se propusieron crear una experiencia futbolística que se alejara de la jugabilidad basada en reflejos para centrarse en la estrategia pura. El desarrollo comenzó oficialmente a mediados de 2025 y, a través de iteraciones continuas, pruebas internas y refinamientos de diseño, HexaFootball evolucionó hacia una experiencia de fútbol táctico por turnos única construida para PC.</p>
-          </div>
-        </section>
-
-        <section id="features" class="space-y-8 font-sans text-left">
-          <h2 class="sidebar-label text-sea uppercase">Características</h2>
-          <ul class="feature-list">
-            <li>Jugabilidad de fútbol por turnos donde la estrategia, el posicionamiento y la previsión importan más que los reflejos.</li>
-            <li>Campo basado en una rejilla hexagonal que transforma el fútbol en un tablero táctico similar al ajedrez.</li>
-            <li>Toma de decisiones tácticas profundas inspirada en juegos de mesa y sistemas de estrategia clásicos.</li>
-            <li>Modo carrera con elecciones de estilo de gestión, construcción de plantillas y desarrollo de equipos a largo plazo.</li>
-            <li>Modo multijugador que permite a los jugadores superar tácticamente a oponentes reales en partidos competitivos.</li>
-            <li>Sistemas de construcción de equipos y gestión de jugadores centrados en roles, sinergia y posicionamiento.</li>
-            <li>Interfaz de usuario limpia, legible y enfocada en la información, diseñada para la planificación y el análisis.</li>
-            <li>Experiencia exclusiva para PC creada para jugadores que disfrutan de una jugabilidad reflexiva y deliberada.</li>
-          </ul>
-        </section>
-
-        <section id="media" class="space-y-24">
-          <h2 class="sidebar-label text-sea uppercase">Recursos Multimedia</h2>
-          
-          <div class="space-y-8">
-            <h3 class="font-display text-2xl font-bold">Capturas de Pantalla</h3>
-            <div class="grid grid-cols-2 gap-4">
-              <img src="../../HexaFootball 1920x1080 Art.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="Art">
-              <img src="../../HexaFootball ScreenShot 1.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS1">
-              <img src="../../HexaFootball ScreenShot 2.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS2">
-              <img src="../../HexaFootball ScreenShot 3.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS3">
-              <img src="../../HexaFootball ScreenShot 4.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS4">
-              <img src="../../HexaFootball ScreenShot 5.png" class="gallery-img rounded-xl border border-white/5 aspect-video object-cover" alt="SS5">
-            </div>
-          </div>
-
-          <div class="space-y-8">
-            <h3 class="font-display text-2xl font-bold">Tráiler Oficial</h3>
-            <div class="aspect-video rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-black">
-              <iframe class="w-full h-full" src="https://www.youtube.com/embed/NRQHUrkaNlQ" frameborder="0" allowfullscreen></iframe>
-            </div>
-          </div>
-
-          <div class="space-y-12 pt-12 border-t border-white/5 text-left">
-            <h3 class="font-display text-2xl font-bold">Logotipos y Marca</h3>
-            <div class="grid grid-cols-2 gap-8 items-center max-w-md">
-              <img src="../../HexaFootball Logo.png" class="gallery-img h-24 w-auto object-contain" alt="HexaFootball Logo">
-              <img src="../../Taka Studio Frame Logo.png" class="gallery-img h-24 w-auto object-contain" alt="Taka Studio Logo">
-            </div>
-          </div>
-        </section>
-
-        <section id="contact" class="pb-20">
-          <h2 class="sidebar-label text-sea uppercase">Contacto</h2>
-          <p class="text-foam text-4xl font-display font-bold hover:text-white transition-colors cursor-pointer">info@takastudio.games</p>
-        </section>
-      </main>
-
-      <aside class="w-full lg:w-80 flex-shrink-0 lg:sticky lg:top-32">
-        <div class="space-y-6">
-          
-          <div class="bg-white/5 p-8 rounded-[2rem] border border-white/10 backdrop-blur-md shadow-2xl">
-            <h3 class="text-[11px] font-bold text-sea uppercase tracking-[0.4em] mb-8 text-center border-b border-white/5 pb-4">Recursos</h3>
-            <div class="space-y-4">
-              <a href="../../All Media.zip" class="btn-download-primary">
-                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                <span>DESCARGAR TODO EL MATERIAL</span>
-              </a>
-              
-              <div class="grid grid-cols-1 gap-3 pt-4 border-t border-white/5">
-                <a href="../../HexaFootball%20ScreenShots.zip" class="btn-download-secondary">
-                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                  <span>CAPTURAS DE PANTALLA</span>
-                </a>
-                
-                <a href="../../Logos.zip" class="btn-download-secondary">
-                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                  <span>LOGOTIPOS</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="bg-white/5 p-8 rounded-[2rem] border border-white/10 text-center">
-            <span class="sidebar-label font-bold">Enlace del Tráiler</span>
-            <a href="https://drive.google.com/file/d/1HEMj69HldlsF164n-C73Vx6qxNOc0wJ5/view?usp=drive_link" target="_blank" class="inline-flex items-center gap-2 text-white/40 hover:text-sea transition-all text-[10px] font-bold tracking-widest uppercase">
-              <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              Ver en Google Drive
-            </a>
-          </div>
-
-        </div>
-      </aside>
-
-    </div>
-  </div>
-
-  <footer class="py-24 border-t border-white/5 text-center bg-navy">
-    <p class="text-white/10 text-[10px] uppercase tracking-[0.5em] font-bold font-sans">© 2026 Taka Studio • Estambul</p>
-  </footer>
-
-  <div id="lightbox" class="fixed inset-0 bg-black/98 hidden items-center justify-center z-[110] p-4 cursor-zoom-out">
-    <img id="lightbox-img" src="" class="max-w-full max-h-full rounded-xl shadow-2xl transition-all duration-300">
-  </div>
-
-  <script>
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
-    document.querySelectorAll('.gallery-img').forEach(img => {
-      img.addEventListener('click', () => {
-        lightboxImg.src = img.src;
-        lightbox.classList.replace('hidden', 'flex');
-      });
-    });
-    lightbox.addEventListener('click', () => {
-      lightbox.classList.replace('flex', 'hidden');
-    });
-  </script>
-
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://www.takastudio.games/" aria-label="Inicio de Taka Studio"><img src="/presskit/assets/mark.webp" alt="" width="44" height="42">Taka Studio</a>
+  <nav class="langs" aria-label="Idioma"><a href="/presskit/" lang="en">English</a><a href="/presskit/tr" lang="tr">Türkçe</a><a href="/presskit/es" lang="es" aria-current=page>Español</a><a href="/presskit/pt" lang="pt">Português</a><a href="/presskit/jp" lang="ja">日本語</a><a href="/presskit/kr" lang="ko">한국어</a><a href="/presskit/cn" lang="zh-CN">简体中文</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div><h1>HexaFootball <span>Kit de prensa</span></h1>
+  <p>Un juego de estrategia futbolística por turnos para PC en el que cada pase, regate y tiro es una decisión.</p>
+  <div class="actions"><a class="btn" href="/presskit/downloads/HexaFootball_press_kit.zip" download>Descargar todo <small>ZIP, 13 MB</small></a><a class="link" href="https://youtu.be/NRQHUrkaNlQ">Ver el tráiler</a></div></div>
+  <img class="art" src="/presskit/assets/art.webp" width="1500" height="844" alt="HexaFootball">
+</div></section>
+<section class="facts" aria-labelledby="es-f"><div class="wrap"><h2 id="es-f">Ficha técnica</h2><dl><div><dt>Desarrollo y edición</dt><dd>Taka Studio</dd></div><div><dt>Fecha de lanzamiento</dt><dd>Próximamente</dd></div><div><dt>Plataforma</dt><dd><a href="https://store.steampowered.com/app/4347390/HexaFootball/">PC (Steam)</a></dd></div><div><dt>Género</dt><dd>Estrategia deportiva por turnos</dd></div><div><dt>Modos</dt><dd>Carrera para un jugador, 1 contra 1 en línea</dd></div><div><dt>Idiomas</dt><dd>14, incluidos español, inglés y árabe</dd></div><div><dt>Sitio web</dt><dd><a href="https://www.takastudio.games/">takastudio.games</a></dd></div></dl></div></section>
+<section class="desc" aria-labelledby="es-d"><div class="wrap"><h2 id="es-d">Descripciones para copiar</h2>
+  <div class="texts"><article><h3>Corta</h3><div class="txt"><p>El fútbol se encuentra con el ajedrez. Dirige a tu equipo en un campo de hexágonos, en partidos por turnos donde cada pase, regate y tiro es una decisión. Gana duelos con un d20 y las estadísticas de tus jugadores, lleva a tu club desde la Sunday League hasta lo más alto y desafía a tus amigos en línea.</p></div><button class="copy" data-done="Copiado">Copiar texto</button></article>
+  <article><h3>Larga</h3><div class="txt"><p>HexaFootball es fútbol 11 contra 11 por turnos para PC, en un campo de hexágonos. Cada turno tiene tres fases: ataque con cuatro movimientos, defensa con cinco y un bonus final de dos. Todo el equipo comparte esos movimientos, y cada acción muestra su probabilidad de éxito antes de jugarla.</p><p>Cuando dos jugadores se encuentran, el duelo se decide con una tirada de d20 y sus estadísticas. En el modo carrera fundas tu propio club, empiezas en la Sunday League y asciendes por una pirámide de cuatro divisiones. En línea, eliges tu plantilla en un draft y juegas uno contra uno.</p></div><button class="copy" data-done="Copiado">Copiar texto</button></article></div></div></section>
+<section class="shots" aria-labelledby="es-s"><div class="wrap"><h2 id="es-s">Capturas de pantalla</h2><p>Elige una imagen para abrir el archivo a tamaño completo.</p><ul><li><a href="/presskit/downloads/HexaFootball_01_tactics.jpg" target="_blank"><img src="/presskit/assets/tactics.webp" alt="" loading="lazy" width="3840" height="2160"><span>Alcance y zonas de presión</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_02_goal.jpg" target="_blank"><img src="/presskit/assets/goal.webp" alt="" loading="lazy" width="3840" height="2160"><span>Un tiro a la escuadra</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_03_duel.jpg" target="_blank"><img src="/presskit/assets/duel.webp" alt="" loading="lazy" width="3840" height="2160"><span>Con el balón en los pies</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_04_celebration.jpg" target="_blank"><img src="/presskit/assets/celebration.webp" alt="" loading="lazy" width="3840" height="2160"><span>Celebración de un gol</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_05_rain.jpg" target="_blank"><img src="/presskit/assets/rain.webp" alt="" loading="lazy" width="3840" height="2160"><span>Partido nocturno bajo la lluvia</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_06_stadium.jpg" target="_blank"><img src="/presskit/assets/stadium.webp" alt="" loading="lazy" width="3840" height="2160"><span>El estadio al atardecer</span><small>3840 × 2160</small></a></li><li><a href="/presskit/downloads/HexaFootball_07_match.jpg" target="_blank"><img src="/presskit/assets/match.webp" alt="" loading="lazy" width="1799" height="886"><span>La pantalla de partido</span><small>1799 × 886</small></a></li><li><a href="/presskit/downloads/HexaFootball_08_menu.jpg" target="_blank"><img src="/presskit/assets/menu.webp" alt="" loading="lazy" width="1718" height="1032"><span>El menú principal</span><small>1718 × 1032</small></a></li></ul></div></section>
+<section class="more"><div class="wrap"><div><h2>Características</h2><ul class="feat"><li>Fútbol 11 contra 11 por turnos en un campo de hexágonos</li><li>Turnos de ataque, defensa y bonus, con movimientos compartidos por todo el equipo</li><li>Un d20 y las estadísticas deciden robos, duelos aéreos y tiros</li><li>Reglamento completo: faltas, tarjetas, fuera de juego, balón parado y cambios</li><li>Modo carrera: funda tu club y asciende por cuatro ligas</li><li>1 contra 1 en línea con draft rápido, mercado de fichajes, formaciones y equipaciones</li><li>Día, noche y lluvia en estadios con paneles LED y una grada viva</li></ul></div><div><h2>La historia</h2><p>HexaFootball nació como un proyecto personal de dos amigos que estudiaban diseño de videojuegos. Todo empezó con una pregunta sencilla: «¿Qué tipo de juego de fútbol nos gustaría jugar a nosotros?»</p><p>El desarrollo comenzó oficialmente a mediados de 2025. Con iteración constante, pruebas internas y trabajo de diseño, se convirtió en un juego de fútbol táctico por turnos creado para PC.</p><p>El estudio toma su nombre de la taka, una pequeña barca tradicional de la costa turca del mar Negro que representa la exploración, la resistencia y lo hecho a mano.</p></div></div></section>
+<section class="logos" aria-labelledby="es-l"><div class="wrap"><div class="row"><h2 id="es-l">Logotipos e ilustración</h2><a class="link" href="/presskit/downloads/HexaFootball_logos.zip" download>Descargar logotipos (ZIP, 6 MB)</a></div><ul><li class="l-taka"><a href="/presskit/downloads/Taka_Studio_logo.png" target="_blank"><img src="/presskit/assets/taka.webp" alt="" loading="lazy"><span>Logotipo de Taka Studio</span></a></li><li class="l-hexa"><a href="/presskit/downloads/HexaFootball_logo.png" target="_blank"><img src="/presskit/assets/hexa.webp" alt="" loading="lazy"><span>Logotipo de HexaFootball</span></a></li><li class="l-art"><a href="/presskit/downloads/HexaFootball_key_art_1920x1080.png" target="_blank"><img src="/presskit/assets/art.webp" alt="" loading="lazy"><span>Ilustración horizontal</span></a></li><li class="l-tall"><a href="/presskit/downloads/HexaFootball_key_art_748x896.png" target="_blank"><img src="/presskit/assets/tall.webp" alt="" loading="lazy"><span>Ilustración vertical</span></a></li></ul></div></section>
+<section class="contact"><div class="wrap"><h2>Contacto de prensa</h2><p>Para entrevistas, claves o cualquier cosa que falte en esta página, escríbenos.</p><a class="mail" href="mailto:info@takastudio.games">info@takastudio.games</a></div></section>
+</main>
+<footer><div class="wrap"><p>© 2026 Taka Studio</p><ul><li><a href="https://store.steampowered.com/app/4347390/HexaFootball/">Steam</a></li><li><a href="https://discord.gg/9uWpzF4U">Discord</a></li><li><a href="https://x.com/takastudiogames">X</a></li><li><a href="https://www.linkedin.com/company/taka-game-studio">LinkedIn</a></li></ul></div></footer>
+<script src="/presskit/assets/press.js"></script>
 </body>
 </html>
